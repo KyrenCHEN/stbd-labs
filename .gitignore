@@ -1,0 +1,10 @@
+input/
+*.csv
+*.shp
+*.shx
+*.dbf
+*.prj
+*.cpg
+q_*.html
+.ipynb_checkpoints/
+__pycache__/
