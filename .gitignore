@@ -8,3 +8,6 @@ input/
 q_*.html
 .ipynb_checkpoints/
 __pycache__/
+
+# notebooks with an embedded API key (local only)
+*_with_key.ipynb
