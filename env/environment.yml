@@ -1,0 +1,13 @@
+name: stbd
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - geopandas>=1.0
+  - pyogrio
+  - scikit-learn
+  - matplotlib
+  - folium
+  - openai
+  - jupyterlab
+  - ipykernel
