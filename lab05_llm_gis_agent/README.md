@@ -2,8 +2,8 @@
 
 | 文件 | 说明 |
 |---|---|
-| `lab02_llm_gis_agent_student.ipynb` | 学生版，含待补全代码和思考题参考答案 |
-| `lab02_llm_gis_agent_solution.ipynb` | 教师版，含完整代码 |
+| `lab05_llm_gis_agent_student.ipynb` | 学生版，含待补全代码和思考题参考答案 |
+| `lab05_llm_gis_agent_solution.ipynb` | 教师版，含完整代码 |
 
 数据与实验一相同，使用 `input/train.csv`，默认抽样 30 万条。所需库：`pandas`、`numpy`、`geopandas`、`scikit-learn`、`openai`。
 
